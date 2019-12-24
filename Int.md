@@ -88,3 +88,10 @@ print(a.dividingFullWidth((high: 1, low: 44)))
 print(Int8.zero,Int8.max,Int8.min,Int8.isSigned,UInt8.isSigned)
 //0 127 -128 true false
 ```
+
+`byteSwapped`交换字节顺序的该整数的表示形式
+```swift
+var a:Int16 = 1
+//1 256 = 16 * 16 16777216 = 256 * 256 * 256
+print(a.byteSwapped)
+```
