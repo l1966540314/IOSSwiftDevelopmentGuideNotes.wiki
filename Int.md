@@ -53,3 +53,10 @@ var a = Int8(100)
 print(a.addingReportingOverflow(10),a.addingReportingOverflow(100))
 //(partialValue: 110, overflow: false) (partialValue: -56, overflow: true)
 ```
+`subtractingReportingOverflow(_:)`减
+
+`multipliedReportingOverflow(by:)`乘
+
+`dividedReportingOverflow(by:)`除
+
+`remainderReportingOverflow(dividingBy:)`取余
