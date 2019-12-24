@@ -105,10 +105,16 @@ print(b.byteSwapped)
 100
 */
 ```
-`bitWidth`Int8:8 Int64:64 Int可用于判断手机系统是32位还是64位
+`bitWidth`Int8:8 Int64:64 Int可用于判断系统是32位还是64位
 ```swift
 var a:Int = 100
 print(Int.bitWidth,a.bitWidth)
 //64 64
 
 ```
+`nonzeroBitCount`获取数值比特位非零个数
+
+`leadingZeroBitCount`前比特位零的个数
+
+`trailingZeroBitCount`后比特位零的个数
+
