@@ -118,3 +118,16 @@ print(Int.bitWidth,a.bitWidth)
 
 `trailingZeroBitCount`后比特位零的个数
 
+`words`转成Words对象
+
+`description`转为String类型
+
+`hashValue`获取哈希值
+
+`customMirror`转为Mirror对象
+```swift
+var a:Int16 = 1583
+var b = "\(a.customMirror.subjectType)"
+print(b)
+//Int16
+```
