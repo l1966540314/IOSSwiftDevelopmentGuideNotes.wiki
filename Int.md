@@ -70,3 +70,8 @@ let a:Int8 = 100
 print(a.dividingFullWidth((high: 1, low: 44)))
 //(quotient: 3, remainder: 0)
 ```
+`magnitude`绝对值，不建议使用
+
+`abs(_:)`绝对值
+
+`signum()`如果这个值是负的，返回-1;如果是正的，返回1;否则,0。
