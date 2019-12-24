@@ -47,3 +47,9 @@ var a = 1_0
 print(a.isMultiple(of: 3),a.isMultiple(of: 5))
 //false true
 ```
+`addingReportingOverflow(_:)`加方法，返回元组，(和数,是否溢出)
+```swift
+var a = Int8(100)
+print(a.addingReportingOverflow(10),a.addingReportingOverflow(100))
+//(partialValue: 110, overflow: false) (partialValue: -56, overflow: true)
+```
