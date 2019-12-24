@@ -75,3 +75,16 @@ print(a.dividingFullWidth((high: 1, low: 44)))
 `abs(_:)`绝对值
 
 `signum()`如果这个值是负的，返回-1;如果是正的，返回1;否则,0。
+
+`zero`0
+
+`min`最小
+
+`max`最大
+
+`isSigned`是否有符号
+
+```swift
+print(Int8.zero,Int8.max,Int8.min,Int8.isSigned,UInt8.isSigned)
+//0 127 -128 true false
+```
