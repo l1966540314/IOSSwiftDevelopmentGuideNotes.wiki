@@ -33,3 +33,11 @@ let y = Int.random(in: 1...100, using: &g)
 //SystemRandomNumberGenerator是随机数的种子，可以在多个线程中安全使用，并尽可能使用加密安全算法。
 ```
 `negate()`相反数
+
+`quotientAndRemainder(dividingBy:)`闭包方法，返回元组，除法返回商和余数
+```swift
+var a = 1_00
+var (q,r) = a.quotientAndRemainder(dividingBy: 3)
+print(a.quotientAndRemainder(dividingBy: 3),q,r)
+//(quotient: 33, remainder: 1) 33 1
+```
