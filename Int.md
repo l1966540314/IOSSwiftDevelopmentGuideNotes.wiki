@@ -139,3 +139,5 @@ let c = Int(integerLiteral: 10)
 print(c.distance(to: 14),c.distance(to: 6))
 //4 -4
 ```
+
+`advanced(by:)`增长，加法
