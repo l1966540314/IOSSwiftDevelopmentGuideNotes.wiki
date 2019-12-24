@@ -131,3 +131,11 @@ var b = "\(a.customMirror.subjectType)"
 print(b)
 //Int16
 ```
+`init(integerLiteral:)`创建一个不可变数值，不建议使用该函数，使用 `let x = 23`方式
+
+`distance(to:)`减法
+```swift
+let c = Int(integerLiteral: 10)
+print(c.distance(to: 14),c.distance(to: 6))
+//4 -4
+```
