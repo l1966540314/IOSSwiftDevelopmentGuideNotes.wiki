@@ -34,10 +34,16 @@ let y = Int.random(in: 1...100, using: &g)
 ```
 `negate()`相反数
 
-`quotientAndRemainder(dividingBy:)`闭包方法，返回元组，除法返回商和余数
+`quotientAndRemainder(dividingBy:)`返回元组，除法返回商和余数
 ```swift
 var a = 1_00
 var (q,r) = a.quotientAndRemainder(dividingBy: 3)
 print(a.quotientAndRemainder(dividingBy: 3),q,r)
 //(quotient: 33, remainder: 1) 33 1
+```
+`isMultiple(of:)`是否为某数的倍数
+```swift
+var a = 1_0
+print(a.isMultiple(of: 3),a.isMultiple(of: 5))
+//false true
 ```
