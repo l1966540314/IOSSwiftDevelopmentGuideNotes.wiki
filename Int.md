@@ -60,3 +60,13 @@ print(a.addingReportingOverflow(10),a.addingReportingOverflow(100))
 `dividedReportingOverflow(by:)`除
 
 `remainderReportingOverflow(dividingBy:)`取余
+
+`multipliedFullWidth(by:)`乘法返回元组，溢出截断返回高位和低位的10进制数
+
+`dividingFullWidth(_:)`被除
+```swift
+//(high: 1, low: 44)为300
+let a:Int8 = 100
+print(a.dividingFullWidth((high: 1, low: 44)))
+//(quotient: 3, remainder: 0)
+```
