@@ -95,3 +95,13 @@ var a:Int16 = 1
 //1 256 = 16 * 16 16777216 = 256 * 256 * 256
 print(a.byteSwapped)
 ```
+存储字节循序，小端顺序和大端顺序，系统默认小端循序`littleEndian` `bigEndian` `init(littleEndian:)` `init(bigEndian:)`
+```swift
+var b:Int16 = Int16(bigEndian: 100)
+print(b,b.littleEndian,b.bigEndian)
+print(b.byteSwapped)
+/*
+25600 25600 100
+100
+*/
+```
